@@ -1,0 +1,9 @@
+[gd_scene load_steps=2 format=3 uid="uid://ckj2mibi80s5m"]
+
+[ext_resource type="PackedScene" uid="uid://boah5803s22d3" path="res://assets_drop/Creature NPC Pack/Remy.fbx" id="1_116m8"]
+
+[node name="Remy" instance=ExtResource("1_116m8")]
+
+[node name="BoneAttachment3D" type="BoneAttachment3D" parent="Skeleton3D" index="7"]
+bone_name = "mixamorig_RightHand"
+bone_idx = 36
