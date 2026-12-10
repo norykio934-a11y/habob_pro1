@@ -33,8 +33,8 @@ jobs:
         with:
           distribution: 'temurin'
           java-version: '17'
-          
-            - name: Setup Godot 4.3 with Android Export Templates
+
+      - name: Setup Godot 4.3 with Android Export Templates
         uses: chickensoft-games/setup-godot@v2
         with:
           version: 4.3.0
@@ -75,4 +75,3 @@ jobs:
           name: HABOB_Pro_APK
           path: build/HABOB_Pro.apk
           retention-days: 30
-
